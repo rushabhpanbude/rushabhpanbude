@@ -75,15 +75,14 @@
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux" />
 
 </td>
-<td width="33%" align="center">
+<td width="45%" align="center">
 
 **AI & GenAI**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-
-<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
-<img src="https://img.shields.io/badge/LangGraph-000000?style=flat-square" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,anaconda" />
+<img src="https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9936e596131f0a19b2c18d_Clip%20path%20group.svg"
+     width="45"
+     alt="LangChain" />
 
 </td>
 </tr>
