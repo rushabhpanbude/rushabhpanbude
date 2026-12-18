@@ -35,53 +35,86 @@
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" />
-</p>
+<table>
+<tr>
+<td width="33%" align="center">
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,vite" />
-</p>
+**Languages**
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" />
 
-### Databases & Messaging
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,kafka" />
-</p>
+</td>
+<td width="33%" align="center">
 
-### Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,linux,nginx" />
-</p>
+**Frontend**
 
-### Generative AI
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-0078D4?style=for-the-badge" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind" />
 
----
+</td>
+<td width="33%" align="center">
 
-## 🚀 Featured Projects
+**Backend**
 
-### 🤖 Enterprise GenAI Assistant
-- Enterprise AI assistant using LangChain and LangGraph.
-- Intelligent intent routing, RAG and SQL-based retrieval.
-- Vector search and MCP-based tool integration.
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 
-### ⚙️ Distributed Systems & Microservices
-- Scalable backend architectures and REST APIs.
-- Microservices and asynchronous processing.
-- Kafka, Redis and AWS infrastructure.
+</td>
+</tr>
+
+<tr>
+<td width="33%" align="center">
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
+
+</td>
+<td width="33%" align="center">
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux" />
+
+</td>
+<td width="33%" align="center">
+
+**AI & GenAI**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+
+<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/LangGraph-000000?style=flat-square" />
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" align="center">
+
+**Messaging & APIs**
+
+<img src="https://skillicons.dev/icons?i=kafka,postman,graphql" />
+
+</td>
+<td width="33%" align="center">
+
+**Tools & Version Control**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+</td>
+<td width="33%" align="center">
+
+**Architecture**
+
+<img src="https://img.shields.io/badge/Microservices-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/System_Design-7C3AED?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-6C47FF?style=flat-square" />
+<img src="https://img.shields.io/badge/MCP-0078D4?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -93,35 +126,8 @@
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushabhpanbude&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
 
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=rushabhpanbude&theme=tokyonight&hide_border=true&border_radius=15" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/rushabh-panbude/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://x.com/rushabhpanbude">
-  <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
 <br/><br/>
 
-**💡 Building today what tomorrow will depend on.**
-
-</div>
-
----
-
-<div align="center">
-
-⭐ From [Rushabh Panbude](https://github.com/rushabhpanbude)
+<img width="50%" src="https://streak-stats.demolab.com?user=rushabhpanbude&theme=tokyonight&hide_border=true&border_radius=15" />
 
 </div>
