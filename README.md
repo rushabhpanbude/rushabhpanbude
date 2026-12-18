@@ -1,57 +1,127 @@
-# Rushabh Panbude  <a href="https://www.linkedin.com/in/rushabh-panbude/"><img align="right" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg"  /></a><a href="https://twitter.com/rushabhpanbude"><img align="right" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" /></a>
+# Rushabh Panbude
 
+<div align="right">
+  <a href="https://x.com/rushabhpanbude">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/x.svg" width="25" alt="X"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rushabh-panbude/">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="25" alt="LinkedIn"/>
+  </a>
+</div>
 
+<div align="center">
 
-- 👋 Hi, I’m @rushabhpanbude 
-- 👀 I’m interested in Software Development 
-- 🌱 I’m currently learning Latest Frameworks 
-- 💞️ I’m looking to collaborate on Open Source 
-- Proficient in C++, JAVA, PYTHON, JAVASCRIPT, and SQL.
-- Ability to translate business requirements into technical solutions.
+### Software Engineer | Full Stack Developer | AI Engineer
 
+**Building scalable systems. Engineering intelligent solutions.**
 
-### Tools and Technology :
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Development;Distributed+Systems+%26+Microservices;Generative+AI+%26+Agentic+AI;Cloud+Architecture+%26+Scalable+Solutions)](https://git.io/typing-svg)
 
+</div>
 
-<img align="left" alt="Cpp" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" />
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="35" height="35" />
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="35" height="35" />
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="35" height="35"/>
-<img align="left" alt="Node.js" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="35" height="35"/>
-<img align="left" width="35px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-plain.svg" />
-<img align="left" src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original-wordmark.svg" alt="flask" width="35" height="35"/>
-<img align="left" alt="Django" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png" />
-<img align="left" src="https://github.com/devicons/devicon/blob/master/icons/android/android-plain-wordmark.svg" alt="java" width="35" height="35"/>
-<img align="left" src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" alt="react" width="35" height="35"/>
-<img align="left" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" alt="css3" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="35" height="35"/>
-<img align="left" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="35" height="35"/>
-<img align="left" src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg" alt="java" width="35" height="35"/>
-<img align="left" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="35" height="35"/>
-<img align="left" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="35" height="35"/>
-<img align="left" src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="35" height="35"/>
-<img align="left"src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-<img align="left" alt="GitHub" width="35px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
+---
 
-  <br><br><br><br>
-  
+## 👨‍💻 About Me
 
-  
-### My GitHub Stats :
+- 🚀 Software Engineer with **5+ years of experience**.
+- 💻 Experienced in building scalable full-stack applications and distributed systems.
+- 🤖 Exploring Generative AI, LLMs, RAG and Agentic AI.
+- ☁️ Experienced in AWS and cloud-native application development.
+- 🧠 Passionate about System Design, Microservices and AI-powered products.
+- 🎯 Focused on writing clean, maintainable and efficient code.
 
-![Rushabh Panbude's GitHub stats](https://github-readme-stats.vercel.app/api?username=rushabhpanbude&show_icons=true&hide_border=true&theme=tokyonight&border_radius=30)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rushabhpanbude&show_icons=true&hide_border=true&theme=tokyonight&layout=compact&border_radius=30)
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,vite" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+</p>
+
+### Databases & Messaging
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,kafka" />
+</p>
+
+### Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,linux,nginx" />
+</p>
+
+### Generative AI
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-0078D4?style=for-the-badge" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Enterprise GenAI Assistant
+- Enterprise AI assistant using LangChain and LangGraph.
+- Intelligent intent routing, RAG and SQL-based retrieval.
+- Vector search and MCP-based tool integration.
+
+### ⚙️ Distributed Systems & Microservices
+- Scalable backend architectures and REST APIs.
+- Microservices and asynchronous processing.
+- Kafka, Redis and AWS infrastructure.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rushabhpanbude&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushabhpanbude&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
+
 <br/>
 
-  
+<img width="90%" src="https://streak-stats.demolab.com?user=rushabhpanbude&theme=tokyonight&hide_border=true&border_radius=15" />
 
-<!---
-rushabhpanbude/rushabhpanbude is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rushabh-panbude/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/rushabhpanbude">
+  <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**💡 Building today what tomorrow will depend on.**
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ From [Rushabh Panbude](https://github.com/rushabhpanbude)
+
+</div>
